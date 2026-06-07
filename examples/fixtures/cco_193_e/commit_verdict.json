@@ -1,0 +1,16 @@
+{
+  "committed": true,
+  "summary": [
+    "Gate 1 (per-sub validity)        : 2/2 nodes pass A10 tests",
+    "Gate 2 (internal-node compose)   : 1 internal node, 4/16 attempts pass at root",
+    "Gate 3 (anti-leakage)            : 0/32 spec-only attempts pass (all fail)",
+    "Gate 4 (spec-derivability)       : mean rating 6.2 / 10 (N=5, threshold 5.0)",
+    "Gate 5 (end-to-end compose)      : every node passes K=32 with spec-class solver alone"
+  ],
+  "gate_2_pass_count": 4,
+  "gate_2_total_attempts": 16,
+  "gate_3_pass_count": 0,
+  "gate_4_mean_rating": 6.2,
+  "gate_4_ratings": [6, 6, 7, 5, 7],
+  "gate_5_per_node_pass_count": {"root": 4, "1": 18, "2": 11}
+}

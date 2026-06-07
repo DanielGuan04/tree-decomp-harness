@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decomp-harness"
+version = "0.1.0"
+description = "Move-based agentic harness for hierarchical problem decomposition, gated by multi-model validity checks."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Daniel Guan" }]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "aiohttp>=3.9",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+# ``sdk`` adds the Claude Agent SDK so ClaudeAgentSDKAgent can route through
+# Claude Max. The Bedrock agent route works without any extras (requests is a
+# core dep). Install ``sdk`` only if you want the Claude Max path.
+sdk = ["claude-agent-sdk>=0.2"]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[tool.setuptools.packages.find]
+include = ["decomp_harness*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

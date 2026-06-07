@@ -1,0 +1,16 @@
+{
+  "tid": "CCO-193_E",
+  "tree_summary": {
+    "root": "Find the lexicographically-largest binary substring (parent problem)",
+    "1":    "Brute force search under length cap K (leaf)",
+    "2":    "Lifting algorithm: largest binary substring in O(n log n) (leaf)"
+  },
+  "n_nodes": 3,
+  "n_internal": 1,
+  "compose_pass_count": 4,
+  "compose_total_attempts": 16,
+  "derivability_ratings": [6, 6, 7, 5, 7],
+  "derivability_mean": 6.2,
+  "end_to_end_per_node_pass_count": {"root": 4, "1": 18, "2": 11},
+  "k_end_to_end": 32
+}

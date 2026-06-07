@@ -1,0 +1,4 @@
+{
+  "tid": "CCO-193_E",
+  "parent_spec": "There is a non-negative integer x. You are given a binary representation of x as a string a of length n+1. You need to find a pair (l,r) such that 0 <= l < r <= n and l < r, where l, r are integers and a[l..r] is a substring of a, and the integer value of that binary substring (interpreted with the leftmost character as the most significant bit) is maximised across all valid pairs (l, r). If multiple pairs achieve the maximum, output the one with the smallest l; among those with the smallest l, output the one with the smallest r.\n\nInput format\nThe first line contains a single integer n (1 <= n <= 2*10^5).\nThe second line contains the binary string a (|a| = n+1, characters from {'0', '1'}).\n\nOutput format\nTwo space-separated integers: l and r.\n\nConstraints\n1 <= n <= 2*10^5\n|a| = n+1\nEvery character of a is '0' or '1'.\n"
+}
